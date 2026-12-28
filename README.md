@@ -9,7 +9,7 @@ I'm open to learning new skills and upskilling my skill set. I enjoy creating
 projects and exploring different fields and technologies to expand my knowledge.
 I'm open to ideas and new experiences.
 
-[Instagram](https://instagram.com/brinda.u2461) · LinkedIn · [Email](mailto:ubrinda05@gmail.com)
+[Instagram](https://instagram.com/brinda.u2461) · [LinkedIn](https://www.linkedin.com/in/brinda-u-550b8a32a) · [Email](mailto:ubrinda05@gmail.com)
 
 ## Technology stack
 
