@@ -1,35 +1,66 @@
-# 💫 About Me:
-Hi, This is Brinda U from BMS College Of Engineering pursuing UG<br>I am open to learning new skills and up-skilling my skill sets<br>I am interested in creating more projects and keeping myself open to various fields and technology to enhance my knowledge<br>Open to ideas and new experiences<br>
+<p align="center">
+  <img src="./profile/emerald-header.svg" alt="Brinda U — Emerald Dev Space" width="100%" />
+</p>
 
+## About me
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/brinda.u2461) ![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ubrinda05@gmail.com) 
+Hi, I'm **Brinda U**, an undergraduate at **BMS College of Engineering**.
+I'm open to learning new skills and upskilling my skill set. I enjoy creating
+projects and exploring different fields and technologies to expand my knowledge.
+I'm open to ideas and new experiences.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+[Instagram](https://instagram.com/brinda.u2461) · LinkedIn · [Email](mailto:ubrinda05@gmail.com)
 
+## Technology stack
+
+- **Languages** — C · C++
+- **Web & mobile** — React · React Native · React Router · Expo
+- **Backend** — Node.js · Express.js · MongoDB · JWT
+- **Tools** — npm · Nodemon · GitHub · Canva
+
+## GitHub overview
+
+![Public repositories, stars and contributions](./profile/stats.svg)
+
+### Top languages
+
+![Languages by public repository code size](./profile/top-langs.svg)
+
+Language shares use the code bytes reported by GitHub for public, non-fork repositories.
+
+### Contribution activity
+
+![GitHub contribution calendar for the last year](./profile/activity.svg)
+
+### Contribution streak
+
+![Current and longest daily contribution streak in the last year](./profile/streak.svg)
+
+The streak is calculated from the last year of GitHub's contribution calendar.
+Cards are generated in this repository and updated daily by GitHub Actions.
+
+## Featured projects
+
+### [WorkLens](https://github.com/BRINDAU16/WORKLENS)
+An AI-powered companion for gig workers to understand earnings, identify possible
+underpayments and get guidance on workplace safety.
+
+### [MealMitra](https://github.com/BRINDAU16/MealMitra)
+A full-stack MERN platform for homemade meal orders and subscriptions, connecting
+customers with local home chefs.
+
+### [AirAware](https://github.com/BRINDAU16/AirAware)
+A college hackathon project for estimating air quality index from same-day
+pollutant measurements, with a local Python API adapter.
+
+[Explore all repositories](https://github.com/BRINDAU16?tab=repositories)
+
+## Currently learning / building
+
+- Learning new technologies and sharpening my skills
+- Building projects and exploring new ideas
+- Improving one commit at a time
 
 ---
-
-## 🌱 My Dev Garden
 
 *Little commits, big dreams. Growing one project at a time.*
-
-### 📊 My GitHub Activity
-
-![GitHub Stats](./profile/stats.svg)
-
-### 🧩 My Coding Palette
-
-![Top Languages](./profile/top-langs.svg)
-
-### 🌿 Currently Growing
-- 🌱 Learning new technologies
-- 💻 Building projects
-- ✨ Exploring new ideas
-- 🚀 Improving one commit at a time
-
----
-
-[![](https://visitcount.itsvg.in/api?id=BRINDAU16&icon=0&color=0)](https://visitcount.itsvg.in)
-
