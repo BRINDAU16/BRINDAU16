@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Brinda U — Emerald Dev Space</title>
+  <desc id="desc">A charcoal and emerald developer profile banner with fine geometric linework.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101917"/>
+      <stop offset="1" stop-color="#0b1010"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#176b4a" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#176b4a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#779b87" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="958" height="238" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="960" height="240" fill="url(#bg)"/>
+    <ellipse cx="802" cy="112" rx="270" ry="185" fill="url(#glow)"/>
+    <rect x="590" width="370" height="240" fill="url(#grid)"/>
+    <g fill="none" stroke="#4fb488" stroke-width="1" opacity=".45">
+      <path d="M630 240C694 216 692 139 753 103S859 65 956 13"/>
+      <path d="M648 240C709 218 707 148 763 114S866 77 960 27"/>
+      <path d="M669 240C722 219 725 158 774 125S873 90 960 42"/>
+      <path d="M691 240C738 218 741 166 786 137S881 104 960 58"/>
+      <path d="M716 240C754 217 758 177 798 149S889 118 960 75"/>
+      <path d="M743 240C773 213 776 185 811 161S895 134 960 94"/>
+      <path d="M773 240C790 214 800 193 825 174S905 150 960 115"/>
+    </g>
+    <path d="M44 47h30" stroke="#48d597" stroke-width="3" stroke-linecap="round"/>
+    <text x="44" y="75" fill="#a4bcae" font-family="Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3">EMERALD DEV SPACE</text>
+    <text x="41" y="146" fill="#e7f1eb" font-family="Georgia, serif" font-size="66">Brinda U</text>
+    <text x="45" y="187" fill="#91c5a7" font-family="Arial, sans-serif" font-size="19" letter-spacing=".5">Developer · Student · Lifelong learner</text>
+  </g>
+  <rect x="1" y="1" width="958" height="238" rx="14" fill="none" stroke="#365b48"/>
+</svg>
